@@ -1,6 +1,6 @@
 # chat-redis-pubsub
 
-Real-time chat using WebSockets, Go, and Redis Pub/Sub.
+A simple real time chat using WebSockets, Go, and Redis Pub/Sub.
 
 ## Architecture
 
